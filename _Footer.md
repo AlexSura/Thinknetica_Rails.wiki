@@ -1,2 +1,3 @@
 
-![ER_rails_correct](https://user-images.githubusercontent.com/19651046/216986349-8d22ce0b-3636-4077-857c-388e5aaef1b7.jpg)
+![ER_THINKNETICA_RAILS](https://user-images.githubusercontent.com/19651046/217534370-bdaf44b5-448b-4974-b9ec-777acc17ac7b.jpg)
+
